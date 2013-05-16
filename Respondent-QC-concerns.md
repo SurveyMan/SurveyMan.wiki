@@ -36,13 +36,15 @@ The [Long String index] (http://www.personal.psu.edu/faculty/j/5/j5j/papers/JRP2
 * 47% of respondents were flagged on one bogus response question. 28% of respondents were flagged on more than one bogus response question. The authors concluded that bogus questions were highly sensitive measure (not sure what this really means).
 * Mahalanobis distance was the most liberal index, while LongString was the most conservative (no indication on whether LongString was per page or whole-survey.)
 * Other indices computed were : 
-** Sum of one or more bogus questions with the wrong answer
-** Mahalanobis distance with p=0.05
-** Average of LongString
-** Max of LongString
-** Psychometric Antonyms
-** Psychometric Synonyms
-** Even-Odd variables (would have to look up the source for this definition)
+   + Sum of one or more bogus questions with the wrong answer
+   + Mahalanobis distance with p=0.05
+   + Average of LongString
+   + Max of LongString
+   + Psychometric Antonyms
+   + Psychometric Synonyms
+   + Even-Odd variables (would have to look up the source for this definition)
 * From aggregated indices, the authors conclude that ~2-5% of respondents were inattentive to the point of being useless. However, 15% were flagged by at least one of the indices. They conclude that this means most respondents occassionally respond inattentively.
 * Inappropriate answers to bogus questions rose from <5% at the beginning of the survey to 25% at the end of the survey.
 * Self-reporting of quality is not useful.
+
+### [Detecting and Deterring Insufficient Effort Responding to Surveys](http://www.jasonhuangatwork.com/papers/Huang_et_al_in_press_JBP-IE_Responding.pdf)
