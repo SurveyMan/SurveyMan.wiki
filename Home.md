@@ -1,2 +1,2 @@
-* [Respondent QC Concerns] (Respondent-QC-concerns)
+* [Respondent QC Concerns] (wiki/Respondent-QC-concerns)
 * [MTurk Setup] (MTurk-Setup)
