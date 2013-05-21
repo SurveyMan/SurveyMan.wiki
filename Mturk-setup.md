@@ -6,5 +6,5 @@
 * Edit `~/dev/aws-mturk-clt-1.3.1/bin/mturk.properties` and set your access and secret keys.
 * Edit `~/dev/aws-mturk-clt-1.3.1/bin/mturk.properties` and change service_url to use https instead of http.
 * Run the contents of the linked [gist](https://gist.github.com/etosch/1f8092efe1cd3767d9db)  on the command line (try clicking "view raw").
-* The contents of your .bash_profile file should look like:
-``export MTURK_CMD_HOME=/Users/jnewman/dev/aws-mturk-clt-1.3.1 ; export JAVA_HOME=/Library/Java/Home``
+* If $JAVA_HOME does not work, try changing the contents of your .bash_profile to contain:
+``export JAVA_HOME=/Library/Java/Home``
