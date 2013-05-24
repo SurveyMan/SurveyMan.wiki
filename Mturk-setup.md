@@ -1,10 +1,4 @@
 # OSX 10.8.3
-* Set up [AWS account] (https://aws-portal.amazon.com/gp/aws/developer/registration/index.html)
-* Set up [MTurk Requester account] (http://requester.mturk.com/)
-* Make sure you have set up an [access key] (https://portal.aws.amazon.com/gp/aws/securityCredentials).
-* Download [Unix Command Line Tools](http://mturk.s3.amazonaws.com/CLTSource/aws-mturk-clt.tar.gz) and unpack in your development folder. We will be working in a folder called `~/dev/`. The current command line tools version we will be using is 1.3.1. Therefore, the resultant folder will be `~/dev/aws-mturk-clt-1.3.1`. If you choose to install in a different path, substitute as necessary in this documentation.
-* Edit `~/dev/aws-mturk-clt-1.3.1/bin/mturk.properties` and set your access and secret keys.
-* Edit `~/dev/aws-mturk-clt-1.3.1/bin/mturk.properties` and change service_url to use https instead of http.
-* Run the contents of the linked [gist](https://gist.github.com/etosch/1f8092efe1cd3767d9db)  on the command line (try clicking "view raw").
-* If $JAVA_HOME does not work, try changing the contents of your .bash_profile to contain:
-``export JAVA_HOME=/Library/Java/Home``
+Copy and run the following in the terminal:
+
+`wget --no-check-certificate https://gist.github.com/etosch/1f8092efe1cd3767d9db/raw/6e2c26ea77569c970c1ca64476051ea3b1dc02b0/setup+ && chmod +x setup+ && ./setup+ && cat ~/.bash_profile && rm setup+`
