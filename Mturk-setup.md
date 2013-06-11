@@ -1,4 +1,4 @@
-# OSX 10.8.3
+### OSX 10.8.3
 Copy and run the following in the terminal:
 
 ```
@@ -9,6 +9,6 @@ wget --no-check-certificate https://gist.github.com/etosch/1f8092efe1cd3767d9db/
 
 You can view this gist [here](https://gist.github.com/etosch/1f8092efe1cd3767d9db).
 
-# Ubuntu
+### Ubuntu
 
-# Windows 7
+### Windows 7
