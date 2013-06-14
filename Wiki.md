@@ -1,2 +1,2 @@
-* [Identifying Careless Responses in Survey Data] (wiki/Identifying-Careless-Responses-in-Survey-Data)
-* [Detecting and Deterring Insufficient Effort Responding] (wiki/Detecting-and-Deterring-Insufficient-Effort-Responding)
+* [Identifying Careless Responses in Survey Data] (Identifying-Careless-Responses-in-Survey-Data)
+* [Detecting and Deterring Insufficient Effort Responding] (Detecting-and-Deterring-Insufficient-Effort-Responding)
