@@ -1,5 +1,3 @@
-### [Identifying Careless Responses in Survey Data] (http://www4.ncsu.edu/~awmeade/Links/Papers/Data_Screening%28SIOP11%29.pdf)
-
 **Content nonresponsivity** is "responding without regard to item content." This type of nonresponsivity is not typically "random" in the statistical sense and may result from respondent fatigue, carelessness, or other lack of engagement. 
 
 Estimated careless response rates:
