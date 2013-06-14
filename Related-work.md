@@ -1,2 +1,2 @@
-* [Respondent QC Concerns] (wiki/Respondent-QC-Concerns)
-* [Crowdsourcing] (wiki/Crowdsourcing)
+* [Respondent QC Concerns] (Respondent-QC-Concerns)
+* [Crowdsourcing] (Crowdsourcing)
