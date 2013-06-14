@@ -1,0 +1,2 @@
+* [Detecting and Deterring Insufficient Effort Responding](Detecting-and-Deterring-Insufficient-Effort-Responding)
+* [Identifying Careless Responses in Survey Data](Identifying-Careless-Responses-in-Survey-Data)
