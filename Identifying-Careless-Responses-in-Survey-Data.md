@@ -1,3 +1,5 @@
+[Identifying Careless Responses in Survey Data] (http://www4.ncsu.edu/~awmeade/Links/Papers/Data_Screening(SIOP11\).pdf)
+
 **Content nonresponsivity** is "responding without regard to item content." This type of nonresponsivity is not typically "random" in the statistical sense and may result from respondent fatigue, carelessness, or other lack of engagement. 
 
 Estimated careless response rates:
@@ -45,4 +47,3 @@ The [Long String index] (http://www.personal.psu.edu/faculty/j/5/j5j/papers/JRP2
 * Inappropriate answers to bogus questions rose from <5% at the beginning of the survey to 25% at the end of the survey.
 * Self-reporting of quality is not useful.
 
-### [Detecting and Deterring Insufficient Effort Responding to Surveys](http://www.jasonhuangatwork.com/papers/Huang_et_al_in_press_JBP-IE_Responding.pdf)
