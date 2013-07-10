@@ -1,3 +1,4 @@
+Download the build from [here] (http://cs.umass.edu/~etosch/surveyman.zip).
 Before running this program, you should create a directory called surveyman in your home directory:
    
     mkdir ~/surveyman
