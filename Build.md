@@ -1,4 +1,4 @@
-Download the build from [here] (http://cs.umass.edu/~etosch/surveyman.zip).
+Download the build from [here] (http://cs.umass.edu/~etosch/surveyman.zip). The documentation will hold for whatever build is posted at the link. If you are having problems, try downloading and walking through a fresh install before posting issues.
 
 Before running this program, you should create a directory called surveyman in your home directory:
    
@@ -22,7 +22,7 @@ whether or not you want to expire any existing old Human Intelligence Tasks on A
 
 The default setting is to post surveys to the Mechanical Turk sandbox. A URL will be printed in your console after posting.
 
-The params.properties file contains information about your HIT. You can change the reward amount, the number of samples, and
+The [params.properties] (wiki/params) file contains information about your HIT. You can change the reward amount, the number of samples, and
 whether to post to the Mechanical Turk sandbox or live system in this file.
 
 Once you have run the initial survey, you may run this file from anywhere.   
