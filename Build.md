@@ -22,7 +22,7 @@ whether or not you want to expire any existing old Human Intelligence Tasks on A
 
 The default setting is to post surveys to the Mechanical Turk sandbox. A URL will be printed in your console after posting.
 
-The [params.properties] (wiki/Params) file contains information about your HIT. You can change the reward amount, the number of samples, and
+The [params.properties] (Params) file contains information about your HIT. You can change the reward amount, the number of samples, and
 whether to post to the Mechanical Turk sandbox or live system in this file.
 
 Once you have run the initial survey, you may run this file from anywhere.   
