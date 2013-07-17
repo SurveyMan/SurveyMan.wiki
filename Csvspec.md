@@ -31,3 +31,16 @@ Most cells (column types) can be expressed as a regex.
 ````
 
 Question and Options have more complex structure.
+
+Questions may contain any characters. However, questions that contain commas must be quoted. Single quotes are not permitted, since SurveyMan cannot disambiguate them from apostrophes. Drafting surveys from within a spreadsheet program should cause no trouble, though the available spreadsheet programs have not yet been exhaustively tested.
+
+Options may be specified in a variety of ways. The current recommended way of specifying options is illustrated in [test3.csv](../tree/master/data/linguistics/test3.csv). If options are ordered, then the default extreme value should be listed along with the other column values in a row. Each subsequent row should only have the  subsequent options listed. If any other values are listed, the csv is malformed. An example of a well formed question with options would be 
+
+| Question | Options | Other Column 
+|---|---|---
+| What is your favorite color? | Blue | Some piece of information
+| | Red | 
+| | Green | 
+| What is your favorite food? | Pizza | Maybe a label
+| | Chianti with a side of fava beans |
+| | Pickled herring |
