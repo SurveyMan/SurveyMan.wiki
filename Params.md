@@ -12,4 +12,6 @@ ____
 | autoapprovaldelay | Long | The number of seconds before auto-approval; this operates independently of the QC 
 | hitlifetime | Long | The number of seconds from the current calendar time before the HIT expires 
 | numparticipants | Integer | The total number of participates/unique surveys 
-| splashpage | String or URL | The text or the url of the text to be displayed when previewing a HIT. <br> When this parameter is absent, the description is displayed.
+| splashpage | String or URL | The text or the url of the text to be displayed when previewing a HIT. <br> Text provided as HTML can also be displayed.
+| sandbox | boolean | Indicates whether the survey should be run in a test environment or live.
+| canskip | boolean | Indicates whether the use can move freely between the questions or if the user must answer each as seen. If canskip is true, the user may choose to move around the survey, but only sees the submit button on the last question. If canskip is false, the user has the option of submitting at any point.
