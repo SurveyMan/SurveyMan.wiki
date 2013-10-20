@@ -22,7 +22,7 @@ All rows are separated by a valid newline character (e.g. "\n", "\r\n", etc.). C
 Most cells (column types) can be expressed as a regex.
 
 ````
-    BLOCK ::= [0-9](.[0-9])*
+    BLOCK ::= [1-9][0-9]*(\.[1-9][0-9]*)*
     RESOURCE ::= <url> | ""
     EXCLUSIVE ::= "true" | "false" | "yes" | "no" | ""
     ORDERED ::= "true" | "false" | "yes" | "no" | ""
@@ -44,3 +44,18 @@ Options may be specified in a variety of ways. The current recommended way of sp
 | What is your favorite food? | Pizza | Maybe a label
 | | Chianti with a side of fava beans |
 | | Pickled herring |
+
+## Block nesting semantics
+
+
+Blocks are used to structure the survey. Survey and experiment structure impacts the quality of surveys. We consider three motivations for providing blocking structure.
+
+* Experiments are often conducted in ordered stages. Questions designed to be administered post stimuli cannot precede the stimuli. 
+* Longer psychological surveys use grouping of questions into stage for quality control. For example, it has been recommended that demographic information be grouped together, which questions pertaining to particular topics be grouped together. These heuristics are used to prevent fatigue amongst participants; poorly designed surveys that require extensive mental effort on the part of the participant can cause degradation in the quality of responses by causing the respondents to become inattentive, lazy, or confused. 
+* Surveys can be thought of as a joint probability distribution of a series of random variables. Each question is its own random variable. Each question can also be thought of as a task. If we have a program that contains many human intelligence tasks, we may want to batch them into a single job. This single job corresponds to a survey. The question blocks may correspond to a task type or a set of independent tasks at the same point in a call graph. The survey structure can be used to emulate program structure.
+
+Users have the option of providing no blocking structure. In this case, we consider the survey to consist of a single block. Blocks are the contain used for randomization. Thus, a blockless survey will be a survey whose questions may appear in any order.
+
+Block enumeration begins at 1 and blocks may be nested. For example, Block 4 is a top level block; questions that have Block 4 as their immediate container may be randomized with respect to each other. No questions associated with any blocks preceding Block 4 may appear after any question contained in Block 4, or any of its successors. Thus, blocks provide a partial ordering. 
+
+A block may contain other blocks. Nesting is indicated by the decimal point, e.g. Block 1.3.6. Let $i$ denote the 0-indexed level at which the block is nested and $j$ denote the index of the block at that level. Then all blocks can be represented by an array $A$ of length $n$, where $A[i]=j$. For our example, we have $A[0]=1$, $A[1]=3$, and $A[2]=6$, where $|A|=n=3$. We require that for all $i<n$, there must exist blocks for all values at $A[i]<j$. Thus, for Block 1.3.6 to exist, we must have Block 1.3.5, ... Block 1.3.1, Block 1.3,...Block 1.1, Block 1. Since in the CSV input file we only label questions with the block number of their immediate parent, we do not need to enumerate enclosing blocks. Thus, we could label some block as 1.2 and then label the next one as 1.3.1. We cannot however go from Block 1.2 to Block 1.3.2. Blocks cannot themselves be randomized; blocks themselves are totally ordered. 
