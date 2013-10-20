@@ -1,11 +1,11 @@
 # CSV Grammar
 
-A survey is comprised of a header row and subsequent entry rows:
+A survey consists of a header row and subsequent entry rows:
 
 ````
     <survey> ::= <header> newline <entries>
 ````
-The header contains at a minumum the columns named "QUESTION" and "OPTIONS". The other semantically important columns have the following defaults:
+The header contains at a minimum the columns named "QUESTION" and "OPTIONS". The other important columns have the following defaults:
 
 * BLOCK - When there is no block column, all questions are assumed to be in the same block.
 * RESOURCE - If there is no resource (i.e. an external file) named, this is an empty string and will not be used.
