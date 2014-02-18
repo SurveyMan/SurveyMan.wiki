@@ -1,0 +1,1 @@
+SurveyMan is designed to have modular backend interfaces to any crowdsourcing website. The majority of our current testing is done on Mechanical Turk. We are currently in the process of supporting locally hosted surveys, for academic environments where the majority of survey respondents will be students.
