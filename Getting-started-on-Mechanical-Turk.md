@@ -1,0 +1,7 @@
+If you would like to use SurveyMan on Mechanical Turk, you will need to set up an account using Amazon Web Services, as well as create a Mechanical Turk account. It will take time for Amazon to approve your registration, so be sure to get started early. 
+
+First sign up for [AWS](http://aws.amazon.com/) and [Mechanical Turk](https://requester.mturk.com/); you should keep your phone handy, since you will be sent a text.
+
+Once you have both accounts set up, you will need to add a `mturk_config` file to your `~/surveyman/` folder. You can do this by navigating to the [AWS Management Console](http://aws.amazon.com/console/) and selecting the <b>Security Credentials</b> option from the <b>My Account/Console</b> menu. Once on this page, expand the option <b>Access Keys (Access Key ID and Secret Access Key)</b> and click on the button <b>Create New Access Key</b>. This will cause a window to open. Select <b>Download Key File</b>, which will cause a file chooser dialogue to open. The default name for the AWS key file is `rootkey`. Be sure to change this to `mturk_config` and save it in `~/surveyman`. 
+
+Now you can get started posting Human Intelligence Tasks to the Mechanical Turk Sandbox. In order to post HITs to "real" Mechanical Turk, you will need to pre-pay for HITs. Sign in to https://requester.mturk.com/ and click on <b>Account Settings</b>. Under the header <b>Your Balance</b>, there will be a link to <b>Prepay for Mechanical Turk HITs</b>.
