@@ -1,0 +1,1 @@
+Testing requires the programs `make` and `lein`. `make` is typically available on most Linux and Mac operating systems. If you would like to test on Windows, an equivalent program is `nmake`. Not of the commands in our Makefile may be valid on Windows machines. If you run into an error, please report it as an issue.
