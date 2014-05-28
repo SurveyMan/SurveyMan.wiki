@@ -6,5 +6,15 @@ So you've decided that you want to contribute to the code base. Great! To cause 
 4. **New features require new tests** Anything you submit that isn't a bug fix (as in, classified as a bug fix on the issues page) needs to have tests associated with it. If it's something that needs to be tested manually, please write a description of how to do so in the body of the pull request. 
 5. **Only issue pull requests to `untested`.**
 
+## What/How to test
+
+In addition to running `make test`, you will want to try: 
+
+1. building the jar
+2. running a test survey locally with the jar
+3. running a test survey on mechanical turk with the jar
+4. processing the output of the survey with the jar
+
+You can run through the whole process by setting your `numparticipants` parameter in `params.properties` to 1, or recruiting friends to take the survey on Mechanical Turk's Sandbox.
 
 The only exception to these rules is when @etosch pushes from `untested` into `master`.
