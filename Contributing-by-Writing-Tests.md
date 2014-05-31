@@ -3,7 +3,7 @@ There are two ways you can contribute to writing tests : by writing test code an
 # Code
 Test code can be written in any JVM language. We currently have tests in Java and Clojure, which are located in the `src/test` folder. If you are new to programming, you should use the existing Java and Clojure examples as a starting point.
 
-Start by noting that there are files `TestLog.java` and 'testLog.clj`, which load in test data from `src/main/resources/test_data`. This is a csv file where the first entry is the relative file path, the second entry is the field separator, and the third entry is a boolean indicating whether we expect the survey to be executed successfully. 
+Start by noting that there are files `TestLog.java` and `testLog.clj`, which load in test data from `src/main/resources/test_data`. This is a csv file where the first entry is the relative file path, the second entry is the field separator, and the third entry is a boolean indicating whether we expect the survey to be executed successfully. 
 
 In Clojure, after the files are loaded in, a fixed number of RandomRespondents are generated and stored for use in the Clojure tests, so they do not have to be re-generated for each test.
 
