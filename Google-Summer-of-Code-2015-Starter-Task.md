@@ -6,6 +6,19 @@ There are many opportunities for individuals of varying backgrounds to contribut
 
 For background reading on the SurveyMan language, take a look at our [2014 OOPSLA paper](http://people.cs.umass.edu/~emery/pubs/SurveyMan-preprint-OOPSLA2014.pdf). You can find more [detailed explanations of the language](http://blogs.umass.edu/etosch/?s=surveyman) on @etosch's blog. [This post](http://blogs.umass.edu/etosch/2014/03/18/survey-language-essentials/) is a good starting point.
 
+## R Interface Starter Task
+To implement an R interface for SurveyMan, you'll need to understand the SurveyMan language and be comfortable in R. You'll also need to communicate across software components and be comfortable with creative problem solving. This starter task is basically a tracer bullet.
+
+The SurveyMan language has implementations in both [Java](http://github.com/SurveyMan/SurveyMan) and [Python](http://github.com/SurveyMan/SMPy). Install one of these implementations. Now try to instantiate a survey using rJava or rPython as appropriate. After you instantiate the survey, call the jsonize method on the survey object (both the Java and Python survey objects support this method). Validate that json against the [survey_output json schema](http://surveyman.github.io/Schemata/survey_output.json).
+
+You may find bugs in the code as you complete the task. If you do, please post to the appropriate issues service. 
+
+Here are some general comments about this task:
+
+* Load a Survey CSV into an R data frame. Although the Java code supports reading from a CSV directly into a Java Survey object, we expect our users to generate their surveys using existing data frames. For the starter task, assume the entire survey exists in one data frame (i.e., the one you'll load in from a CSV). It's possible that rPython and/or rJava only support evaling strings, and don't have any mapping between R objects and their respective objects. If so, you may be stuck having to just call something like `json <- rJava.exec('Survey s = new CSVParser(new CSVLexer("some_survey.csv")).parse(); s.jsonize();')`.
+
+* This project doesn't strictly require that you interface with prior implementations; we just think that doing so will make things easier. If using rJava or rPython is not appropriate, we can always just implement the SurveyMan language in R. You may opt to implement a simple survey object in R for the starter task instead. Take a look at the language specification if you decide to do this. I recommend implementing a subset of the language (e.g., no blocks, only exclusive questions) and a jsonize function that converts the R survey into json that passes the validation mentioned above. If you cannot find json schema validation implemented in R ([there aren't any implementations listed on the json-schema website](http://json-schema.org/implementations.html)), you may copy and paste into a web interface to ensure that the schema validates. 
+
 ## Blocks Language Starter Task
 The blocks language logic will need to modify the [surveyman.js module](http://github.com/SurveyMan/surveyman.js) to have more of the functionality of [SurveyMan](http://githib.com/SurveyMan/SurveyMan). 
 
