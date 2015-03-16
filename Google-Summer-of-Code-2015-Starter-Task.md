@@ -6,6 +6,8 @@ There are many opportunities for individuals of varying backgrounds to contribut
 
 For background reading on the SurveyMan language, take a look at our [2014 OOPSLA paper](http://people.cs.umass.edu/~emery/pubs/SurveyMan-preprint-OOPSLA2014.pdf). You can find more [detailed explanations of the language](http://blogs.umass.edu/etosch/?s=surveyman) on @etosch's blog. [This post](http://blogs.umass.edu/etosch/2014/03/18/survey-language-essentials/) is a good starting point.
 
+__Please Note__ SurveyMan is currently maintained by one developer and the documentation may be out of date in some repositories. Please report any documentation issues in the appropriate repository's issue service. If you are able to correct the documentation yourself, please do so via a pull request. We appreciate any constructive feedback you may be able to provide!
+
 ## R Interface Starter Task
 To implement an R interface for SurveyMan, you'll need to understand the SurveyMan language and be comfortable in R. You'll also need to communicate across software components and be comfortable with creative problem solving. This starter task is basically a tracer bullet.
 
